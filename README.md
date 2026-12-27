@@ -1,6 +1,8 @@
 # Night Shift, Worn Lightly
 
-![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)
+![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/karmilanerila/penguin-lighthouse-night-shift-scanner0313/rank.svg) ![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/karmilanerila/penguin-lighthouse-night-shift-scanner0313/reward.svg)
+
+Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e
 
 A sleepy penguin wears the tiny lighthouse like a nightcap, saluting with one flipper and holding a steaming mug while its beam guides a small boat home.
 
